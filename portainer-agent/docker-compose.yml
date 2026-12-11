@@ -1,7 +1,7 @@
 ---
 services:
   portainer_agent:
-    image: portainer/agent:2.45.5
+    image: portainer/agent:3.2.0
     container_name: portainer_agent
     restart: always
     ports:
